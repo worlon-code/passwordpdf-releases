@@ -1,7 +1,7 @@
 {
-    "version": "1.3.0",
-    "buildNumber": 148,
-    "downloadUrl": "https://github.com/worlon-code/passwordpdf-releases/raw/main/releases/v1.3.0/app-release.apk",
-    "sha256": "8c9f9ae16e6efdd30e184fdbcb25b4efddc0221cec0030a23b0f87e5ae1e870b",
-    "releaseNotes": "Update 1.3.0:\n\n1. Sign PDFs with a certificate, or create your own signature in the app. Signed files show who signed and whether they changed.\n2. Open certificate-locked PDFs, and try to repair damaged ones.\n3. Back up to your own Google Drive, encrypted with a passphrase only you know.\n4. Review what a restore will change before it happens.\n5. New Home shortcuts, compress to a size you choose, and cancel long tasks."
+    "version": "1.3.2",
+    "buildNumber": 149,
+    "downloadUrl": "https://github.com/worlon-code/passwordpdf-releases/raw/main/releases/v1.3.2/app-release.apk",
+    "sha256": "0492ba5a353f562da2d8e185dda030ceed7cc050a130faba86df453e86d41207",
+    "releaseNotes": "Update 1.3.2:\n\n1. A fresh look for My Library and On Phone.\n2. Compress several PDFs at once, in the background.\n3. Fixed: the app could close, or show the wrong document, when opening a file from another app.\n4. Fixed: the open-source licences screen did not open.\n5. Fixed: the history of exports was lost when the app restarted."
 }
