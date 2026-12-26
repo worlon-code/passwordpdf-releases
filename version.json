@@ -1,7 +1,7 @@
 {
-    "version": "1.2.10",
-    "buildNumber": 146,
-    "downloadUrl": "https://github.com/worlon-code/passwordpdf-releases/raw/main/releases/v1.2.10/app-release.apk",
-    "sha256": "72b63f33e6342931762b0c9e390dd3c15b837cad5811f93c3d328cbfacc17f94",
-    "releaseNotes": "Update v1.2.10:\n\n1. PDF Viewer: Restored one-tap Save File button with direct copy to App Library.\n2. Office Suite: Word (.docx) to PDF pure Dart offline export and in-app document viewing enhancements.\n3. Scanner & OCR: Document scanning with edge detection, interactive crop, and text recognition capabilities.\n4. Stability & Security: Enhanced provider lifecycle management, encrypted vault storage fixes, and bug fixes."
+    "version": "1.3.0",
+    "buildNumber": 148,
+    "downloadUrl": "https://github.com/worlon-code/passwordpdf-releases/raw/main/releases/v1.3.0/app-release.apk",
+    "sha256": "8c9f9ae16e6efdd30e184fdbcb25b4efddc0221cec0030a23b0f87e5ae1e870b",
+    "releaseNotes": "Update 1.3.0:\n\n1. Sign PDFs with a certificate, or create your own signature in the app. Signed files show who signed and whether they changed.\n2. Open certificate-locked PDFs, and try to repair damaged ones.\n3. Back up to your own Google Drive, encrypted with a passphrase only you know.\n4. Review what a restore will change before it happens.\n5. New Home shortcuts, compress to a size you choose, and cancel long tasks."
 }
