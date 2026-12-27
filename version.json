@@ -1,7 +1,7 @@
 {
-    "version": "1.3.2",
-    "buildNumber": 149,
-    "downloadUrl": "https://github.com/worlon-code/passwordpdf-releases/raw/main/releases/v1.3.2/app-release.apk",
-    "sha256": "0492ba5a353f562da2d8e185dda030ceed7cc050a130faba86df453e86d41207",
-    "releaseNotes": "Update 1.3.2:\n\n1. A fresh look for My Library and On Phone.\n2. Compress several PDFs at once, in the background.\n3. Fixed: the app could close, or show the wrong document, when opening a file from another app.\n4. Fixed: the open-source licences screen did not open.\n5. Fixed: the history of exports was lost when the app restarted."
+    "version": "1.4.0",
+    "buildNumber": 150,
+    "downloadUrl": "https://github.com/worlon-code/passwordpdf-releases/raw/main/releases/v1.4.0/app-release.apk",
+    "sha256": "f2709759b8034e899ec55c4000378c0d9143bbf63a4e9a31e596ff6ed21c31ed",
+    "releaseNotes": "Update 1.4.0:\n\n1. A new look across the whole app, including the opening, lock and Home screens.\n2. A new PDF screen: your most used tools at the bottom, everything else under All tools.\n3. A new file manager and simpler Settings.\n4. Very large PDFs now open in the app.\n5. Scan both sides of an ID card onto one page.\n6. Hold the app icon to scan, add a file or open your passwords.\n7. Safer: deleting a folder asks first, and a new password is checked before it is saved.\n8. Fixed: searching with the keyboard open, combining filters on On Phone, off-centre PDF pages, and several smaller problems."
 }
